@@ -1,0 +1,10 @@
+CompileFlags:
+  CompilationDatabase: build-debug
+---
+If:
+  PathMatch: .*src/include/.*\.h
+CompileFlags:
+  Add: [-I../src/include, -Isrc/include, -I/opt/homebrew/include, -include, ../src/include/postgres.h]
+---
+Diagnostics:
+  UnusedIncludes: None
